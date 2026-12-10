@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/sverrehu/goutils/compare/v1.0.7...v1.0.8) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update module golang.org/x/image to v0.49.0 ([#23](https://github.com/sverrehu/goutils/issues/23)) ([2565b58](https://github.com/sverrehu/goutils/commit/2565b58fdf30a5954072e673e085cca6e4d8f5a3))
+
 ## [1.0.7](https://github.com/sverrehu/goutils/compare/v1.0.6...v1.0.7) (2026-11-23)
 
 
